@@ -1,0 +1,5 @@
+run_ts,venue,side,reach_bps,top_orders,orders_10bps,orders_50bps,orders_100bps,makers_10bps,makers_50bps,makers_100bps
+2026-12-01T00:30:41+00:00,hyperliquid,bid,1935.48,1,48,140,231,,,
+2026-12-01T00:30:41+00:00,hyperliquid,ask,1951.03,1,53,144,204,,,
+2026-12-01T00:30:41+00:00,lighter,bid,6114.05,2,26,45,54,13,21,24
+2026-12-01T00:30:41+00:00,lighter,ask,36365.18,3,18,36,44,10,17,19
