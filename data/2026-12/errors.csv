@@ -9,3 +9,4 @@ run_ts,venue,token,kind,message
 2026-12-07T13:30:38+00:00,edgex,SUI,error,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-07T13:30:38+00:00,edgex,ENA,error,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-07T13:30:38+00:00,edgex,ZEC,error,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-21T11:00:50+00:00,lighter,XRP,error,[lighter] orderBookDetails request failed: 
