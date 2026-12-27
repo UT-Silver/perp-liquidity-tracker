@@ -10,3 +10,23 @@ run_ts,venue,token,kind,message
 2026-12-07T13:30:38+00:00,edgex,ENA,error,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-07T13:30:38+00:00,edgex,ZEC,error,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-21T11:00:50+00:00,lighter,XRP,error,[lighter] orderBookDetails request failed: 
+2026-12-27T13:01:15+00:00,lighter,BTC,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,ETH,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,SOL,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,HYPE,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,DOGE,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,XRP,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,PUMP,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,SUI,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,ENA,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+2026-12-27T13:01:15+00:00,lighter,ZEC,error,"[lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"

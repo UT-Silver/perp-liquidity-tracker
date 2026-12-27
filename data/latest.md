@@ -1,4 +1,4 @@
-# Perp slippage snapshot — 2026-12-27T12:00:54+00:00
+# Perp slippage snapshot — 2026-12-27T13:01:15+00:00
 
 Total cost = slippage vs mid + base-tier taker fee, in bps, averaged over buy & sell. `*` = book snapshot too shallow to fill the clip.
 
@@ -6,119 +6,130 @@ Total cost = slippage vs mid + base-tier taker fee, in bps, averaged over buy & 
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 0.02 | 4.01 | 4.18 | 5.24 | 5.86 | 10.44 | 17.73 |
-| edgex | 0.04 | 4.93 | 4.98 | 5.04 | 5.12 | 6.75 | 8.72 |
-| extended | 0.20 | 2.70 | 2.85 | 3.59 | 4.54 | 21.73 | 1465.17* |
-| grvt | 0.02 | 4.51 | 4.51 | 5.73* | 5.74* | 5.74* | 5.74* |
-| hyperliquid | 0.20 | 4.60 | 4.65 | 5.08 | 5.58 | 8.09 | 10.19 |
-| lighter | 0.66 | 3.26 | 3.39 | 4.04 | 4.18* | 4.33* | 4.33* |
-| paradex | 2.78 | 2.18 | 2.21 | 2.44 | 26.41 | 104.96* | 104.96* |
+| aster | 0.02 | 4.01 | 4.06 | 4.79 | 5.77 | 10.87 | 19.35 |
+| edgex | 0.14 | 4.57 | 4.57 | 4.63 | 4.79 | 6.05 | 8.11 |
+| extended | 0.20 | 2.60 | 2.70 | 3.29 | 4.27 | 20.15 | 1452.39* |
+| grvt | 0.02 | 4.51 | 4.51 | 4.66 | 5.06* | 5.06* | 5.06* |
+| hyperliquid | 0.20 | 4.67 | 4.79 | 4.80 | 4.86 | 7.41 | 10.00 |
+| paradex | 3.12 | 1.56 | 1.85 | 2.20 | 33.68 | 111.77* | 111.77* |
 
 ## ETH
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 0.06 | 4.03 | 4.10 | 4.46 | 4.74 | 8.00 | 17.52 |
-| edgex | 0.31 | 5.20 | 5.25 | 5.27 | 5.42 | 6.97 | 10.41 |
-| extended | 0.63 | 2.81 | 3.50 | 6.42 | 8.80 | 18.86 | 158.66* |
-| grvt | 0.06 | 4.53 | 4.86 | 5.10* | 5.10* | 5.10* | 5.10* |
-| hyperliquid | 0.63 | 4.81 | 4.86 | 5.41 | 6.12 | 10.53 | 17.77 |
-| lighter | 0.63 | 3.13 | 3.70 | 4.19 | 4.77 | 9.18 | 14.21 |
-| paradex | 0.75 | 0.97 | 2.50 | 19.25 | 106.54* | 132.92* | 132.92* |
+| aster | 0.06 | 4.03 | 4.07 | 4.47 | 4.77 | 7.86 | 19.55 |
+| edgex | 0.38 | 5.18 | 5.22 | 5.24 | 5.36 | 6.65 | 8.94 |
+| extended | 0.63 | 3.75 | 4.25 | 6.57 | 8.53 | 19.47 | 167.28* |
+| grvt | 0.06 | 4.53 | 4.82 | 5.02* | 5.02* | 5.02* | 5.02* |
+| hyperliquid | 0.63 | 4.81 | 4.81 | 4.98 | 5.55 | 8.44 | 12.59 |
+| paradex | 4.02 | 2.47 | 3.58 | 18.40 | 110.21* | 133.43* | 133.43* |
 
 ## SOL
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 1.65 | 5.63 | 5.65 | 7.14 | 8.91 | 30.75 | 96.19* |
-| edgex | 3.31 | 6.15 | 6.15 | 6.15 | 6.65 | 13.03 | 29.12 |
-| extended | 0.17 | 3.01 | 3.76 | 5.37 | 7.00 | 2820.79* | 2820.79* |
-| grvt | 1.65 | 5.33 | 5.95 | 8.66 | 12.13* | 12.75* | 12.75* |
-| hyperliquid | 0.17 | 4.65 | 5.89 | 9.65 | 11.93 | 21.79 | 37.96 |
-| lighter | 1.16 | 3.59 | 4.19 | 5.73 | 7.79 | 24.45 | 30.88* |
-| paradex | 6.94 | 3.47 | 3.59 | 276.66* | 276.66* | 276.66* | 276.66* |
+| aster | 1.65 | 5.24 | 5.61 | 7.23 | 8.83 | 36.21 | 101.70* |
+| edgex | 3.31 | 6.16 | 6.16 | 6.16 | 6.65 | 13.19 | 31.31 |
+| extended | 0.17 | 2.77 | 3.42 | 4.91 | 6.76 | 2821.61* | 2821.61* |
+| grvt | 1.66 | 5.33 | 5.95 | 8.47 | 12.50* | 12.76* | 12.76* |
+| hyperliquid | 0.17 | 4.99 | 6.12 | 8.31 | 11.18 | 21.41 | 36.50 |
+| paradex | 6.96 | 3.48 | 3.62 | 276.75* | 276.75* | 276.75* | 276.75* |
 
 ## HYPE
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 1.16 | 4.67 | 6.33 | 10.18 | 17.30 | 68.02* | 68.02* |
-| edgex | 1.88 | 5.44 | 5.67 | 35.19 | 104.68 | 170.99* | 170.99* |
-| extended | 0.14 | 3.03 | 4.92 | 11.88 | 20.23 | 2465.94* | 2465.94* |
-| grvt | 0.14 | 4.57 | 5.26 | 5.56* | 5.56* | 5.56* | 5.56* |
-| hyperliquid | 0.14 | 5.11 | 8.38 | 13.42 | 16.65 | 44.67 | 75.53 |
-| lighter | 0.72 | 3.29 | 4.24 | 7.86 | 11.08 | 39.47* | 39.47* |
-| paradex | 6.81 | 3.40 | 4.21 | 231.57* | 231.57* | 231.57* | 231.57* |
+| aster | 0.14 | 4.82 | 5.98 | 12.69 | 20.71 | 66.47* | 66.47* |
+| edgex | 1.74 | 5.37 | 5.55 | 17.58 | 112.30 | 171.51* | 171.51* |
+| extended | 0.14 | 2.93 | 4.48 | 11.90 | 21.27 | 2443.62* | 2443.62* |
+| grvt | 0.14 | 4.57 | 5.31 | 5.57* | 5.57* | 5.57* | 5.57* |
+| hyperliquid | 0.14 | 5.95 | 8.06 | 13.28 | 16.34 | 40.76 | 63.71 |
+| paradex | 8.12 | 4.06 | 4.06 | 229.57* | 229.57* | 229.57* | 229.57* |
 
 ## DOGE
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 2.04 | 6.04 | 6.94 | 11.61 | 309.53* | 2195.60* | 2195.60* |
-| edgex | 6.13 | 7.57 | 9.50 | 21.93 | 64.15* | 64.15* | 64.15* |
-| extended | 2.45 | 3.92 | 5.70 | 13.10 | 28.63* | 28.63* | 28.63* |
-| grvt | 2.04 | 6.51 | 8.71 | 17.19 | 17.65* | 17.65* | 17.65* |
-| hyperliquid | 0.20 | 6.30 | 8.95 | 15.56 | 21.87 | 126.84 | 154.58* |
-| lighter | 1.02 | 5.09 | 11.79 | 22.83 | 32.91 | 69.58* | 69.58* |
-| paradex | 14.32 | 7.15 | 305.33* | 305.33* | 305.33* | 305.33* | 305.33* |
+| aster | 4.11 | 6.05 | 6.92 | 11.82 | 309.97* | 2249.73* | 2249.73* |
+| edgex | 4.11 | 6.55 | 8.39 | 21.04 | 67.21* | 67.21* | 67.21* |
+| extended | 1.64 | 4.08 | 5.98 | 14.88 | 30.32* | 30.32* | 30.32* |
+| grvt | 2.05 | 6.60 | 9.38 | 16.30 | 16.99* | 16.99* | 16.99* |
+| hyperliquid | 0.21 | 6.06 | 9.28 | 15.19 | 20.85 | 124.88 | 159.49* |
+| paradex | 14.39 | 7.19 | 304.87* | 304.87* | 304.87* | 304.87* | 304.87* |
 
 ## XRP
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 1.24 | 4.62 | 5.92 | 9.03 | 15.15 | 742.52* | 742.52* |
-| edgex | 3.71 | 6.36 | 6.42 | 9.12 | 13.49 | 42.97* | 42.97* |
-| extended | 1.24 | 3.69 | 5.99 | 17.64 | 1646.27* | 1646.27* | 1646.27* |
-| grvt | 1.24 | 5.19 | 6.25 | 9.44 | 9.72* | 9.72* | 9.72* |
-| hyperliquid | 0.12 | 4.75 | 6.45 | 9.31 | 12.08 | 32.98 | 57.53 |
-| lighter | 0.46 | 4.00 | 5.82 | 11.17 | 15.89 | 38.93 | 63.75* |
-| paradex | 13.63 | 7.42 | 23.09 | 278.27* | 278.27* | 278.27* | 278.27* |
+| aster | 1.24 | 4.62 | 5.90 | 8.84 | 14.74 | 719.79* | 719.79* |
+| edgex | 2.49 | 5.74 | 5.88 | 8.48 | 12.89 | 41.85* | 41.85* |
+| extended | 1.24 | 3.45 | 5.32 | 16.53 | 1699.62* | 1699.62* | 1699.62* |
+| grvt | 1.24 | 5.65 | 6.75 | 11.74* | 12.26* | 12.26* | 12.26* |
+| hyperliquid | 0.12 | 4.96 | 6.40 | 9.15 | 11.77 | 32.48 | 58.06 |
+| paradex | 11.19 | 6.21 | 24.30 | 279.38* | 279.38* | 279.38* | 279.38* |
 
 ## PUMP
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 9.59 | 13.37 | 20.99 | 85.00 | 246.61* | 246.61* | 246.61* |
-| edgex | 9.59 | 17.63 | 22.92 | 49.47 | 68.13* | 68.13* | 68.13* |
-| extended | 3.19 | 4.87 | 11.15 | 5079.03* | 12829.32* | 17617.91* | 17617.91* |
-| grvt | 6.39 | 10.41 | 22.21* | 23.87* | 23.87* | 23.87* | 23.87* |
-| hyperliquid | 3.19 | 9.55 | 16.97 | 29.08 | 41.32 | 197.80* | 197.80* |
-| lighter | 3.19 | 7.38 | 11.94 | 37.66 | 76.40 | 256.89* | 256.89* |
-| paradex | 13.75 | 6.87 | 31.55 | 125.87* | 125.87* | 125.87* | 125.87* |
+| aster | 9.52 | 11.70 | 21.60 | 87.92 | 252.90* | 252.90* | 252.90* |
+| edgex | 9.53 | 17.55 | 23.01 | 46.60 | 69.44* | 69.44* | 69.44* |
+| extended | 3.17 | 4.82 | 10.85 | 4476.86* | 11698.20* | 16497.68* | 16497.68* |
+| grvt | 3.17 | 7.66 | 18.68 | 23.42* | 23.42* | 23.42* | 23.42* |
+| hyperliquid | 3.17 | 6.63 | 17.14 | 29.86 | 43.92 | 222.79* | 222.79* |
+| paradex | 14.30 | 7.14 | 28.17 | 120.54* | 120.54* | 120.54* | 120.54* |
 
 ## SUI
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 3.47 | 6.66 | 18.35 | 81.61 | 367.01* | 367.01* | 367.01* |
-| edgex | 3.47 | 6.23 | 10.35 | 66.14 | 95.60* | 95.60* | 95.60* |
-| extended | 1.91 | 3.82 | 5.74 | 15.29 | 27.10* | 27.10* | 27.10* |
-| grvt | 1.73 | 5.58 | 9.06 | 13.49* | 13.49* | 13.49* | 13.49* |
-| hyperliquid | 0.17 | 6.45 | 11.68 | 20.16 | 31.14 | 127.33* | 127.33* |
-| lighter | 2.60 | 5.63 | 14.56 | 46.32 | 121.06* | 121.06* | 121.06* |
-| paradex | 15.62 | 7.80 | 557.84* | 557.84* | 557.84* | 557.84* | 557.84* |
+| aster | 1.74 | 6.88 | 19.10 | 83.35 | 368.03* | 368.03* | 368.03* |
+| edgex | 3.48 | 6.24 | 10.14 | 69.68 | 95.49* | 95.49* | 95.49* |
+| extended | 1.04 | 3.73 | 6.08 | 15.79 | 26.81* | 26.81* | 26.81* |
+| grvt | 1.74 | 6.00 | 9.66 | 14.61* | 14.61* | 14.61* | 14.61* |
+| hyperliquid | 0.17 | 6.28 | 12.85 | 20.79 | 33.03 | 126.30* | 126.30* |
+| paradex | 15.66 | 7.82 | 550.81* | 550.81* | 550.81* | 550.81* | 550.81* |
 
 ## ENA
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 5.39 | 9.30 | 18.13 | 37.59 | 270.88* | 270.88* | 270.88* |
-| edgex | 11.55 | 10.27 | 10.52 | 12.75 | 15.82 | 41.98* | 41.98* |
-| extended | 0.77 | 5.16 | 10.67 | 54.67 | 2620.53* | 2620.53* | 2620.53* |
-| grvt | 0.77 | 6.32 | 8.72* | 8.72* | 8.72* | 8.72* | 8.72* |
-| hyperliquid | 1.54 | 6.61 | 12.37 | 33.90 | 51.55 | 332.59* | 332.59* |
-| lighter | 2.30 | 5.35 | 8.82 | 72.88 | 406.78* | 406.78* | 406.78* |
-| paradex | 1245.90 | 1104.61 | 1221.59* | 1221.59* | 1221.59* | 1221.59* | 1221.59* |
+| aster | 4.63 | 8.66 | 18.56 | 41.00 | 269.73* | 269.73* | 269.73* |
+| edgex | 12.35 | 10.67 | 10.92 | 13.14 | 16.22 | 38.71* | 38.71* |
+| extended | 0.77 | 5.10 | 11.61 | 52.16 | 2688.78* | 2688.78* | 2688.78* |
+| grvt | 1.54 | 6.52 | 9.35* | 9.35* | 9.35* | 9.35* | 9.35* |
+| hyperliquid | 0.77 | 7.89 | 13.71 | 33.83 | 51.92 | 331.12* | 331.12* |
+| paradex | 23.17 | 11.57 | 250.87* | 250.87* | 250.87* | 250.87* | 250.87* |
 
 ## ZEC
 
 | venue | spread bps | $10,000 | $100,000 | $500,000 | $1,000,000 | $5,000,000 | $10,000,000 |
 |---|---|---|---|---|---|---|---|
-| aster | 1.11 | 5.26 | 6.71 | 12.72 | 19.12 | 346.69* | 503.44* |
-| edgex | 0.74 | 4.87 | 5.11 | 7.04 | 48.27* | 48.27* | 48.27* |
-| extended | 2.55 | 4.41 | 8.75 | 28.15 | 87.87* | 87.87* | 87.87* |
-| grvt | 0.49 | 5.36 | 7.76 | 9.40* | 9.40* | 9.40* | 9.40* |
-| hyperliquid | 0.25 | 5.79 | 9.07 | 14.61 | 17.84 | 45.88 | 71.21 |
-| lighter | 1.14 | 3.98 | 5.18 | 8.07 | 14.61 | 72.56 | 97.03* |
-| paradex | 8.01 | 4.00 | 4.00 | 139.51* | 139.51* | 139.51* | 139.51* |
+| aster | 1.24 | 5.16 | 6.26 | 11.95 | 17.90 | 357.52* | 497.95* |
+| edgex | 0.75 | 4.87 | 5.13 | 7.12 | 44.17* | 44.17* | 44.17* |
+| extended | 1.47 | 3.85 | 8.19 | 27.15 | 88.21* | 88.21* | 88.21* |
+| grvt | 2.61 | 6.53 | 8.08 | 9.46* | 9.46* | 9.46* | 9.46* |
+| hyperliquid | 0.12 | 4.66 | 5.96 | 9.53 | 13.49 | 41.57 | 63.83 |
+| paradex | 8.01 | 4.00 | 4.00 | 128.11* | 128.11* | 128.11* | 128.11* |
 
+## Errors
+- lighter / BTC: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / ETH: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / SOL: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / HYPE: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / DOGE: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / XRP: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / PUMP: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / SUI: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / ENA: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+- lighter / ZEC: [lighter] orderBookDetails request failed: Server error '503 Service Unavailable' for url 'https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
